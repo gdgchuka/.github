@@ -1,41 +1,36 @@
 # GDG on Campus — Chuka University
 
-**Small Community, Big Builders.**
+We are the student developer community at Chuka University building across AI, web, mobile, cloud, and cybersecurity—and turning weekly builds into a lasting **Wall of Fame**.
 
-We are the student developer community at Chuka University building practical projects across AI, web, mobile, cloud, and cybersecurity—and sharing what we ship every week.
-
+- **Wall of Fame Index:** [friday-showcase](https://github.com/GDG-on-Campus-Chuka-University/friday-showcase)
 - **Instagram:** [@gdgchuka](https://instagram.com/gdgchuka)
 - **Showcase Hub & Editorial Calendar:** `[Add Notion Showcase URL]`
 - **Submit a Project (Permanent Form):** `[Add Google Form URL]`
 
 ---
 
-## Friday Showcase Rules
+## Friday Showcase & Wall of Fame
 
-Every Friday we highlight community builds across **GitHub Org**, **Notion**, and **Instagram**:
+Every Friday we highlight community projects across **GitHub Org**, **Notion**, and **Instagram**:
 
-1. **Submit once:** Send your project through the permanent Google Form (no need to wait for a special event form).
-2. **Prep your repo:** Make sure the code lives in or links cleanly to an org-compatible repository with a clear summary and demo/screenshot links.
-3. **Review & schedule:** Core leads review submissions for quality, safety, and clarity, then schedule selected builds in Notion (`Submitted` → `Needs Info` → `Scheduled` → `Posted`).
-4. **Cross-post:** Featured projects get a spotlight post on **Instagram** (with builder tags), an archived entry in **Notion**, and a reference/repo under **GDG on Campus — Chuka University**.
-
----
-
-## Repo Naming & Quality Bar
-
-Before asking for a showcase feature or merging into a shared org repo:
-
-- **Naming:** Use `gdg-chuka-<project-slug>` (lowercase, hyphen-separated, descriptive).
-- **Documentation:** Include a working `README.md` covering what it does, tech stack, setup steps, live/demo link (if any), and contributors.
-- **Security hygiene:** Never commit secrets, API keys, `.env` files, credentials, or private tokens. Use `.env.example` instead.
-- **Topics:** Add relevant repository topics such as `gdg-chuka` and `friday-showcase` (plus stack tags like `react`, `python`, `ai`, or `security`).
-- **Licensing:** Include a clear open-source license (such as `MIT`) where appropriate so others know how they can read or reuse the code.
+- **Personal repos stay personal:** Builders keep ownership of their own repositories; our [friday-showcase](https://github.com/GDG-on-Campus-Chuka-University/friday-showcase) repo indexes links, stacks, and notes while the org hosts shared chapter tools, starter kits, and handoff repos.
+- **Editorial pipeline:** Submissions move through `Submitted` → `Needs Info` → `Scheduled` → `Posted` in Notion before Friday's post.
+- **Credit & tags:** Featured cards credit builder GitHub profiles, Instagram handles, and live demos.
 
 ---
 
-## Code of Conduct & Help
+## Org Repos, Naming & Quality Bar
 
-We expect everyone in our spaces—online and on campus—to keep discussions respectful, inclusive, and focused on learning.
+- **Shared / org-owned repos:** Use `gdg-chuka-<project-slug>` (lowercase, hyphen-separated).
+- **Documentation:** Include a clear `README.md` (purpose, stack, setup, contributors).
+- **Security hygiene:** Never commit API keys, `.env` files, tokens, or credentials—use `.env.example`.
+- **Topics & licensing:** Tag relevant repos with `gdg-chuka` and `friday-showcase`, and include an explicit license (such as `MIT`) for shared org code.
 
-- **Questions & team chat:** `discord.com` · `https://chat.whatsapp.com/IPedST6DUT50jBs4ZBkduX`
-- **Report an issue or conduct concern:** Open an issue in the relevant repository (for technical bugs) or contact the chapter leads directly via `[Add Chapter Contact Email / gdgchuka@gmail.com]` for sensitive/conduct reports.
+---
+
+## Code of Conduct & Support
+
+Keep community spaces welcoming, respectful, and focused on learning.
+
+- **Community chat:** `[Add WhatsApp Community Link]` · `[Add Discord Invite URL]`
+- **Issues & conduct reports:** Open an issue in the relevant repo for technical bugs, or contact the leads at `[Add Chapter Contact Email / gdgchuka@gmail.com]`.
