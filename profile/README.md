@@ -2,7 +2,7 @@
 
 We are the student developer community at Chuka University building across AI, web, mobile, cloud, and cybersecurity—and turning weekly builds into a lasting **Wall of Fame**.
 
-- **Wall of Fame Index:** [friday-showcase](https://github.com/GDG-on-Campus-Chuka-University/friday-showcase)
+- **Wall of Fame Index:** [friday-showcase](https://github.com/gdgchuka/friday-showcase)
 - **Instagram:** [@gdgchuka](https://instagram.com/gdgchuka)
 - **Showcase Hub & Editorial Calendar:** `[Add Notion Showcase URL]`
 - **Submit a Project (Permanent Form):** `[Add Google Form URL]`
@@ -13,7 +13,7 @@ We are the student developer community at Chuka University building across AI, w
 
 Every Friday we highlight community projects across **GitHub Org**, **Notion**, and **Instagram**:
 
-- **Personal repos stay personal:** Builders keep ownership of their own repositories; our [friday-showcase](https://github.com/GDG-on-Campus-Chuka-University/friday-showcase) repo indexes links, stacks, and notes while the org hosts shared chapter tools, starter kits, and handoff repos.
+- **Personal repos stay personal:** Builders keep ownership of their own repositories; our [friday-showcase](https://github.com/gdgchuka/friday-showcase) repo indexes links, stacks, and notes while the org hosts shared chapter tools, starter kits, and handoff repos.
 - **Editorial pipeline:** Submissions move through `Submitted` → `Needs Info` → `Scheduled` → `Posted` in Notion before Friday's post.
 - **Credit & tags:** Featured cards credit builder GitHub profiles, Instagram handles, and live demos.
 
@@ -32,5 +32,5 @@ Every Friday we highlight community projects across **GitHub Org**, **Notion**, 
 
 Keep community spaces welcoming, respectful, and focused on learning.
 
-- **Community chat:** `[Add WhatsApp Community Link]` · `[Add Discord Invite URL]`
+- **Community chat:** [WhatsApp Community](https://chat.whatsapp.com/IPedST6DUT50jBs4ZBkduX) · [Discord](https://discord.com/)
 - **Issues & conduct reports:** Open an issue in the relevant repo for technical bugs, or contact the leads at `[Add Chapter Contact Email / gdgchuka@gmail.com]`.
