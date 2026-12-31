@@ -4,8 +4,8 @@ We are the student developer community at Chuka University building across AI, w
 
 - **Wall of Fame Index:** [friday-showcase](https://github.com/gdgchuka/friday-showcase)
 - **Instagram:** [@gdgchuka](https://instagram.com/gdgchuka)
-- **Showcase Hub & Editorial Calendar:** `[Add Notion Showcase URL]`
-- **Submit a Project (Permanent Form):** `[Add Google Form URL]`
+- **Showcase Hub & Editorial Calendar:** [Notion Showcase](https://hurricane-fiber-aa1.notion.site/GDG-Chuka-Friday-Showcase-447394279ee980249718f212f922bc91)
+- **Submit a Project (Permanent Form):** [Google Form URL](https://forms.gle/vGFjngXBvSwwj2jx9)
 
 ---
 
